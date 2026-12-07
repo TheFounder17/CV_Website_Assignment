@@ -1,0 +1,250 @@
+:root{
+    /* Colors */
+    --main-background: #121212;
+    --secondary-background: #161616;
+    --cards-and-buttons: #20242C;
+    --borders-and-separators: #383838;
+    --main-text:#F2F2F2;
+    --secondary-text:#A0A0A0;
+    --main-accent:#8ab1fa;
+    --secondary-accent:#b8d0fc;
+}
+
+body{
+    background-color: var(--main-background);
+    color: var(--main-text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    display: flex;
+    background-color: var(--secondary-background);
+    margin:10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+nav li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-menu{
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+    background-color: var(--secondary-background);
+}
+
+.nav-link-btn{
+    text-decoration: none;
+    background-color: var(--cards-and-buttons);
+    color: var(--main-text);
+    border-radius: 8px;
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 30px;
+    Display: flex;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.nav-link-btn:hover{
+    transform: scale(1.05);
+    background-color: var(--main-accent);
+    color: var(--main-background);
+}
+
+.nav-logo-img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+}
+
+.short-desription{
+    background-color: var(--secondary-background);
+    margin:10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2{
+    color: var(--main-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.project-table{
+    width: calc(100% - 20px);
+    background-color: var(--secondary-background);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+
+.project-description{
+    padding: 10px;
+    background-color: var(--cards-and-buttons);
+    margin:10px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 30%;
+    vertical-align: top;
+}
+
+.project-image{
+    background-color: var(--cards-and-buttons);
+    margin:10px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 70%;
+}
+
+.project-image-source {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    display: block;
+}
+
+.project-viewer {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 10px;
+    display: none;
+}
+
+.project-viewer-button{
+    text-decoration: none;
+    background-color: #343b49;
+    color: var(--main-text);
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 30px;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.project-viewer-button:hover{
+    transform: scale(1.05);
+    background-color: var(--main-accent);
+    color: var(--main-background);
+}
+
+
+
+.project-description-list{
+    list-style: none;
+    padding: 10px;
+    margin: 0px;
+}
+
+.project-description-header{
+    font-size:50px;
+    font-weight: bold;
+    color: var(--main-accent)
+}
+
+.project-description-text{
+    color: var(--secondary-accent);
+    font-size: 20px;
+}
+
+.project-characteristics-table{
+    padding-top: 100px;
+    color: var(--main-text);
+    font-size: 25px;
+    width:100%;
+    vertical-align: bottom;
+}
+
+.project-characteristic{
+    color: var(--secondary-text)
+}
+
+.project-characteristic-value{
+    text-align: right;
+}
+
+
+.about-me-section{
+    background-color: var(--secondary-background);
+    margin:10px;
+    padding: 10px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-me-text{
+    text-align: justify;
+    font-size: 20px;
+    background-color: var(--cards-and-buttons);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.about-me-table{
+    background-color: var(--cards-and-buttons);
+    width: 50%;
+    padding: 20px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.about-me-column-header-art{
+    width: 25%;
+    text-align: left;
+    padding-left: 50px;
+    font-size: 30px;
+}
+
+.about-me-column-header-coding{
+    width: 25%;
+    text-align: right;
+    padding-right: 50px;
+    font-size: 30px;
+}
+
+.art-list, .coding-list{
+    list-style-type:none;
+
+}
+
+.coding-skill{
+    color: var(--secondary-accent);
+    text-align: right;
+    font-size: 20px;
+}
+
+.art-skill{
+    color: var(--secondary-accent);
+    text-align: left;
+    font-size: 20px;
+}
+
+
+
+.contact-me-link{
+    text-decoration: none;
+    color: var(--main-text);
+}

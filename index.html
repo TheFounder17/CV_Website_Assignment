@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a class="nav-logo" href="index.html"><img class="nav-logo-img" src="images/logo.jpg" alt=""></a>
+        <ul class="nav-menu">
+            <li><button class="nav-link-btn" onclick="document.getElementById('about-me').scrollIntoView({behavior: 'smooth'})">За мен</button></li>
+            <li><button class="nav-link-btn"><a class="contact-me-link" href="https://www.instagram.com/thefounder.blend/">Свържи се с мен</a></button></li>
+            <li><button class="nav-link-btn"><a class="contact-me-link" href="https://www.artstation.com/the_founder159">ArtStation</a></button></li>
+        </ul>
+    </nav>
+
+    <div class="short-desription">
+        <h1>Мартин Джамбазов</h1>
+        <h2>3D Artist</h2>
+        <h2>Избрани проекти</h2>
+    </div>
+
+    <table class="project-table">
+        <tr>
+            <td class="project-description">
+                <ul class="project-description-list">
+                    <li class="project-description-header">Sci-Fi War Robot</li>
+                    <li class="project-description-text"><p>Напълно game-ready модел с PBR текстури, предварително направени анимации, и лесен за използване rig. Asset, който всеки game developer би искал да включи в своята игра! </p></li>
+                    <li>
+                        <table style="padding-top:170px" class="project-characteristics-table">
+                            <tr>
+                                <td class="project-characteristic">Софтуер:</td>
+                                <td class="project-characteristic-value">Blender</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Rigged:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Animation-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Game-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Текстури:</td>
+                                <td class="project-characteristic-value">PBR</td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </td>
+
+            <td class="project-image">
+                <img class="project-image-source" src="Images\sci_fi_war_robot.png" alt="">
+                <iframe class="project-viewer" title="Sci-Fi War Robot Model" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/561f1289aca242ba9d72bc8b8782719d/embed"> </iframe>
+            
+                <div class="viewer-buttons">
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, false)">
+                        Render
+                    </button>
+
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, true)">
+                        3D Model
+                    </button>
+                </div>
+            </td>
+            
+        </tr>
+    </table>
+
+
+
+    <table class="project-table">
+        <tr>
+            <td class="project-image">
+                <img class="project-image-source" src="Images\the_mansion_keeper.png" alt="">
+                <iframe class="project-viewer" title="The Masion Keeper" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/2a0f1599be8847d6a0ec36ab1c5a4318/embed"> </iframe>
+                <div class="viewer-buttons">
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, false)">
+                        Render
+                    </button>
+
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, true)">
+                        3D Model
+                    </button>
+                </div>
+            </td>
+
+            <td class="project-description">
+                <ul class="project-description-list">
+                    <li class="project-description-header">The Mansion Keeper</li>
+                    <li class="project-description-text"><p>Вдъхновен от песента "Mansion" на артиста NF, този модел е създаден за cinematic рендъри и анимации. Включва smoke simulation, перфектна топология, предварително направени анимации и PBR текстури!</p></li>
+                    <li>
+                        <table style="padding-top:150px" class="project-characteristics-table">
+                            <tr>
+                                <td class="project-characteristic">Софтуер:</td>
+                                <td class="project-characteristic-value">Blender, Krita</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Rigged:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Animation-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Game-Ready:</td>
+                                <td class="project-characteristic-value">Не</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Текстури:</td>
+                                <td class="project-characteristic-value">PBR</td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+
+
+    <table class="project-table">
+        <tr>
+            <td class="project-description">
+                <ul class="project-description-list">
+                    <li class="project-description-header">Neon Sniper</li>
+                    <li class="project-description-text"><p>Личният снайпер на една от моите героини. Напълно game-ready модел, PBR текстури и добра топология!</p></li>
+                    <li>
+                        <table style="padding-top:250px" class="project-characteristics-table">
+                            <tr>
+                                <td class="project-characteristic">Софтуер:</td>
+                                <td class="project-characteristic-value">Blender</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Rigged:</td>
+                                <td class="project-characteristic-value">Не</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Animation-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Game-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Текстури:</td>
+                                <td class="project-characteristic-value">PBR</td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </td>
+
+            <td class="project-image">
+                <img class="project-image-source" src="Images\sniper.png" alt="">
+                <iframe class="project-viewer" title="Sci-Fi Stylized Sniper" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/cca840dfe0e3419e993683dece29928e/embed"> </iframe>
+                <div class="viewer-buttons">
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, false)">
+                        Render
+                    </button>
+
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, true)">
+                        3D Model
+                    </button>
+                </div>
+            </td>
+            
+        </tr>
+    </table>
+
+
+
+    <table class="project-table">
+        <tr>
+            <td class="project-image">
+                <img class="project-image-source" src="Images\projector.png" alt="">
+                <iframe class="project-viewer" title="Robotic Projector Model" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/ddd6745074de49ea930cb9cca0b613e1/embed"> </iframe>
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, false)">
+                        Render
+                    </button>
+
+                    <button class="project-viewer-button" onclick="SwitchViewer(this, true)">
+                        3D Model
+                    </button>
+                </div>
+            </td>
+
+            <td class="project-description">
+                <ul class="project-description-list">
+                    <li class="project-description-header">Sci-Fi Projector</li>
+                    <li class="project-description-text"><p>Модел, който имаше една конкретна задача и тя беше да изпрати съобщение до един конкретен човек.</p></li>
+                    <li>
+                        <table style="padding-top:250px;" class="project-characteristics-table">
+                            <tr>
+                                <td class="project-characteristic">Софтуер:</td>
+                                <td class="project-characteristic-value">Blender</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Rigged:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Animation-Ready:</td>
+                                <td class="project-characteristic-value">Да</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Game-Ready:</td>
+                                <td class="project-characteristic-value">Не</td>
+                            </tr>
+                            <tr>
+                                <td class="project-characteristic">Текстури:</td>
+                                <td class="project-characteristic-value">Процедурни</td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+    <div id="about-me" class="about-me-section">
+        <h2>За мен:</h2>
+        <p class="about-me-text">Здравейте, казвам се Мартин Джамбазов, от гр. София. Завършил съм Професионална гимназия по телекомуникации като приложен програмист.
+            Занимавам се с 3D изкуство, моделирам скулптирам, текстурирам и анимирам 3D модели от нулата! Също така се занимавам с
+            full stack програмиране на сайтове и приложения!
+        </p>
+
+        <table class="about-me-table">
+            <tr>
+                <h2>Умения:</h2>
+                <td class="about-me-column-header-art">3D Изуство</td>
+                <td class="about-me-column-header-coding">Програмиране</td>
+            </tr>
+            <tr>
+                <td>
+                    <ul class="art-list">
+                        <li class="art-skill">3D Моделиране</li>
+                        <li class="art-skill">Скулптиране</li>
+                        <li class="art-skill">Текстуриране</li>
+                        <li class="art-skill">Анимиране</li>
+                    </ul>
+                </td>
+
+                <td>
+                    <ul class="coding-list">
+                        <li class="coding-skill">C#</li>
+                        <li class="coding-skill">HTML</li>
+                        <li class="coding-skill">CSS</li>
+                        <li class="coding-skill">JS</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
